@@ -1,50 +1,114 @@
+# 👋 Hey, I'm Harshdip Bhagat
 
-<!--
-**Harshdipbhagat01/Harshdipbhagat01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full Stack Developer | Java | Spring Boot | React | Exploring AI
 
-Here are some ideas to get you started:
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Java+%26+Spring+Boot+Developer;React+%26+Frontend+Enthusiast;Building+Projects+That+Solve+Problems;Exploring+Artificial+Intelligence](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=700\&lines=Full+Stack+Developer;Java+%26+Spring+Boot+Developer;React+%26+Frontend+Enthusiast;Building+Projects+That+Solve+Problems;Exploring+Artificial+Intelligence)" alt="Typing SVG" /> \</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Harshdipbhagat01&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=Harshdipbhagat01\&label=PROFILE+VIEWS\&color=0e75b6\&style=for-the-badge)" alt="Profile Views" />   \<img src="[https://img.shields.io/github/followers/Harshdipbhagat01?label=Followers&style=for-the-badge&color=blue](https://img.shields.io/github/followers/Harshdipbhagat01?label=Followers\&style=for-the-badge\&color=blue)" alt="Followers" />   \<img src="[https://img.shields.io/github/stars/Harshdipbhagat01?label=Stars&style=for-the-badge&color=yellow](https://img.shields.io/github/stars/Harshdipbhagat01?label=Stars\&style=for-the-badge\&color=yellow)" alt="Stars" /> \</p>
 
+---
 
-<h1 align="center">Hi 👋, I'm Harshdip Bhagat</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+## 🚀 About Me
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=harshdipbhagat01&label=Profile%20views&color=0e75b6&style=flat" alt="harshdipbhagat01" /> </p>
+I'm a passionate Full Stack Developer from India who enjoys building web applications and solving real-world problems through technology.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=harshdipbhagat01" alt="harshdipbhagat01" /></a> </p>
+- 🔭 Currently working on **Hospital Management System**
+- 🌱 Currently learning **Artificial Intelligence and advanced backend development**
+- 💻 Interested in **Full Stack Development and REST API development**
+- 👯 Open to collaborating on interesting software projects
+- 🤝 Always excited to learn new technologies and improve my skills
+- 💬 Ask me about **Java, Spring Boot, React, JavaScript and MySQL**
+- 📫 Reach me at: [**harshdipb493@gmail.com**](mailto\:harshdipb493@gmail.com)
+- ⚡ Fun fact: I love turning ideas into working applications!
 
-- 🔭 I’m currently working on [hospial mangagent system](https://github.com/Harshdipbhagat01/Hospital_management_system)
+---
 
-- 🌱 I’m currently learning **AI**
+## 🛠️ Tech Stack & Tools
 
-- 👯 I’m looking to collaborate on [Real-Time Team Workspace](https://github.com/Harshdipbhagat01/number-system)
+### Programming Languages
 
-- 🤝 I’m looking for help with [Real-Time Team Workspace](https://github.com/Harshdipbhagat01/number-system)
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=java,js,python](https://skillicons.dev/icons?i=java,js,python)" /> \</p>
 
-- 💬 Ask me about **Full Stack Dev**
+### Frontend Development
 
-- 📫 How to reach me **harshdipb493@gmail.com**
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,react,nextjs,sass,vue](https://skillicons.dev/icons?i=html,css,bootstrap,react,nextjs,sass,vue)" /> \</p>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/harshdip-bhagat" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="harshdip-bhagat" height="30" width="40" /></a>
-</p>
+### Backend Development
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=spring,nodejs](https://skillicons.dev/icons?i=spring,nodejs)" />
+\</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=harshdipbhagat01&show_icons=true&locale=en&layout=compact" alt="harshdipbhagat01" /></p>
+### Database & Cloud
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=harshdipbhagat01&show_icons=true&locale=en" alt="harshdipbhagat01" /></p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,docker](https://skillicons.dev/icons?i=mysql,mongodb,docker)" />
+\</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=harshdipbhagat01&" alt="harshdipbhagat01" /></p>
+### Tools & Technologies
 
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,idea](https://skillicons.dev/icons?i=git,github,vscode,postman,idea)" />
+\</p>
+
+---
+
+## 📊 GitHub Analytics
+
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Harshdipbhagat01&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Harshdipbhagat01\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true\&count_private=true)" alt="GitHub Statistics" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Harshdipbhagat01&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=Harshdipbhagat01\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Most Used Languages" /> \</p>
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/Public%20Repositories-Dynamic-blue?style=for-the-badge&logo=github](https://img.shields.io/badge/Public%20Repositories-Dynamic-blue?style=for-the-badge\&logo=github)" alt="Repositories" />   \<img src="[https://img.shields.io/github/forks/Harshdipbhagat01/Hospital_management_system?style=for-the-badge&label=HMS%20Forks](https://img.shields.io/github/forks/Harshdipbhagat01/Hospital_management_system?style=for-the-badge\&label=HMS%20Forks)" alt="HMS Forks" /> \</p>
+
+---
+
+## 🔥 Contribution Streak
+
+\<p align="center">   \<img width="75%" src="[https://streak-stats.demolab.com?user=Harshdipbhagat01&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Harshdipbhagat01\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+
+---
+
+## 📈 Contribution Activity Graph
+
+\<p align="center">   \<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Harshdipbhagat01&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Harshdipbhagat01\&theme=tokyo-night\&hide_border=true\&area=true)" alt="Contribution Activity Graph" /> \</p>
+
+---
+
+## 🏆 GitHub Achievements
+
+\<p align="center">
+&#x20; \<img width="100%" src="[https://github-profile-trophy.vercel.app/?username=Harshdipbhagat01&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7](https://github-profile-trophy.vercel.app/?username=Harshdipbhagat01\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=10\&column=7)" alt="GitHub Trophies" />
+\</p>
+
+---
+
+## 💻 Featured Projects
+
+### 🏥 Hospital Management System
+
+A full-stack hospital management project focused on managing hospital-related operations.
+
+**Technologies:** Java, Spring Boot, React, MySQL, Spring Security, JWT
+
+🔗 [View Repository](https://github.com/Harshdipbhagat01/Hospital_management_system)
+
+### 🔢 Number System
+
+A programming project hosted on GitHub.
+
+🔗 [View Repository](https://github.com/Harshdipbhagat01/number-system)
+
+\<p align="center">   \<a href="[https://github.com/Harshdipbhagat01?tab=repositories](https://github.com/Harshdipbhagat01?tab=repositories)">     \<img src="[https://img.shields.io/badge/Explore%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20All%20Repositories-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="All Repositories" />   \</a> \</p>
+
+---
+
+## 🌐 Connect With Me
+
+\<p align="center">   \<a href="[https://linkedin.com/in/harshdip-bhagat](https://linkedin.com/in/harshdip-bhagat)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn" />   \</a>   \<a href="mailto\:harshdipb493\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail" />   \</a>   \<a href="[https://github.com/Harshdipbhagat01](https://github.com/Harshdipbhagat01)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a> \</p>
+
+---
+
+\<p align="center">
+&#x20; \### 💡 "Code. Learn. Build. Repeat."
+&#x20; \<br/>
+&#x20; ⭐ Thanks for visiting my profile! Let's connect and build something amazing together.
+\</p>
